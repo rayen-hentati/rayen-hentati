@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 195" width="1100" height="195" role="img" aria-label="Rayen Hentati GitHub Telemetry & Language Distribution">
+  <defs>
+    <linearGradient id="metBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1b"/>
+      <stop offset="100%" stop-color="#111a2c"/>
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="0" y="0" width="576" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1096" height="191" rx="16" fill="url(#metBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Card: Repository & Engineering Telemetry -->
+  <g transform="translate(22, 20)">
+    <rect width="420" height="155" rx="12" fill="#0d1524" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">TELEMETRY // ACCOUNT_METRICS</text>
+    <circle cx="398" cy="24" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 2x2 Metrics Grid -->
+    <g transform="translate(18, 46)">
+      <rect width="184" height="44" rx="8" fill="#131e33" stroke="#1e293b"/>
+      <text x="12" y="18" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">REPOSITORIES</text>
+      <text x="12" y="36" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16" font-weight="800">17 <tspan fill="#22d3ee" font-size="11" font-weight="600">(9 Public · 8 R&amp;D)</tspan></text>
+    </g>
+
+    <g transform="translate(214, 46)">
+      <rect width="188" height="44" rx="8" fill="#131e33" stroke="#1e293b"/>
+      <text x="12" y="18" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">CONTRIBUTIONS (2026)</text>
+      <text x="12" y="36" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16" font-weight="800">59+ <tspan fill="#10b981" font-size="11" font-weight="600">Active Commits</tspan></text>
+    </g>
+
+    <g transform="translate(18, 99)">
+      <rect width="184" height="44" rx="8" fill="#131e33" stroke="#1e293b"/>
+      <text x="12" y="18" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">CERTIFICATIONS</text>
+      <text x="12" y="36" fill="#fdba74" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CSWA · NVIDIA DL</text>
+    </g>
+
+    <g transform="translate(214, 99)">
+      <rect width="188" height="44" rx="8" fill="#131e33" stroke="#1e293b"/>
+      <text x="12" y="18" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">CORE DOMAIN</text>
+      <text x="12" y="36" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="12" font-weight="700">IoT · Robotics · AI</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Language Distribution -->
+  <g transform="translate(462, 20)">
+    <rect width="616" height="155" rx="12" fill="#0d1524" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">STACK_RATIO // MOST USED LANGUAGES (ALL REPOS)</text>
+    <text x="596" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">LIVE AUDIT</text>
+
+    <!-- Multi-Segment Animated Language Bar (576px wide) -->
+    <g transform="translate(20, 48)" clip-path="url(#langBarClip)">
+      <rect x="0" y="0" width="299" height="14" fill="#22d3ee"/>
+      <rect x="299" y="0" width="122" height="14" fill="#fbbf24"/>
+      <rect x="421" y="0" width="113" height="14" fill="#10b981"/>
+      <rect x="534" y="0" width="33" height="14" fill="#ea580c"/>
+      <rect x="567" y="0" width="9" height="14" fill="#818cf8"/>
+      <!-- Shimmer highlight sweep -->
+      <rect x="-120" y="0" width="120" height="14" fill="#ffffff" opacity="0.18">
+        <animate attributeName="x" values="-120;640" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Language Legend Grid -->
+    <g transform="translate(20, 84)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+      <!-- Row 1 -->
+      <circle cx="6" cy="8" r="5" fill="#22d3ee"/>
+      <text x="18" y="12" fill="#f8fafc" font-weight="700">TypeScript <tspan fill="#94a3b8" font-weight="500">52.0%</tspan></text>
+
+      <circle cx="204" cy="8" r="5" fill="#fbbf24"/>
+      <text x="216" y="12" fill="#f8fafc" font-weight="700">JavaScript <tspan fill="#94a3b8" font-weight="500">21.2%</tspan></text>
+
+      <circle cx="402" cy="8" r="5" fill="#10b981"/>
+      <text x="414" y="12" fill="#f8fafc" font-weight="700">Python <tspan fill="#94a3b8" font-weight="500">19.6%</tspan></text>
+
+      <!-- Row 2 -->
+      <circle cx="6" cy="38" r="5" fill="#ea580c"/>
+      <text x="18" y="42" fill="#f8fafc" font-weight="700">HTML / CSS <tspan fill="#94a3b8" font-weight="500">5.7%</tspan></text>
+
+      <circle cx="204" cy="38" r="5" fill="#818cf8"/>
+      <text x="216" y="42" fill="#f8fafc" font-weight="700">C / Embedded / Misc <tspan fill="#94a3b8" font-weight="500">1.5%</tspan></text>
+    </g>
+  </g>
+</svg>

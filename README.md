@@ -78,6 +78,5 @@
 ### `04 // PROFILE METRICS`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rayen-hentati&show_icons=true&bg_color=0b111d&title_color=22d3ee&icon_color=ea580c&text_color=e2e8f0&border_color=1e293b" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayen-hentati&layout=compact&bg_color=0b111d&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b" />
+  <img src="./assets/profile-metrics.svg" alt="Rayen Hentati GitHub Telemetry & Language Distribution" width="100%" />
 </div>
