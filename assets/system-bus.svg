@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 170" width="1100" height="170" role="img" aria-label="4-Bus Industrial Architecture Pipeline">
+  <defs>
+    <linearGradient id="busBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#111a2c"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1096" height="166" rx="14" fill="url(#busBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Connecting Data Conduit Rail -->
+  <line x1="140" y1="85" x2="960" y2="85" stroke="#334155" stroke-width="3"/>
+  <line x1="140" y1="85" x2="960" y2="85" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 14" stroke-opacity="0.7">
+    <animate attributeName="stroke-dashoffset" values="48;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Node 1: Embedded & IoT -->
+  <g transform="translate(22, 22)">
+    <rect width="246" height="126" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">BUS_01 // EMBEDDED_IOT</text>
+    <text x="16" y="52" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Edge Acquisition</text>
+    <text x="16" y="76" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">ESP32 · Arduino · RPi Pico</text>
+    <text x="16" y="96" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">MQTT · MFRC522 · PZEM-004T</text>
+    <circle cx="226" cy="22" r="4" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 2: Applied AI & Vision -->
+  <g transform="translate(292, 22)">
+    <rect width="246" height="126" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">BUS_02 // APPLIED_AI</text>
+    <text x="16" y="52" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Vision &amp; Inference</text>
+    <text x="16" y="76" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">OpenCV · Deep Learning</text>
+    <text x="16" y="96" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">Sign AI · MATLAB · Chatbots</text>
+    <circle cx="226" cy="22" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 3: Automation & CAD -->
+  <g transform="translate(562, 22)">
+    <rect width="246" height="126" rx="12" fill="#0f172a" stroke="#ea580c" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">BUS_03 // PLC_ROBOTICS</text>
+    <text x="16" y="52" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Automation &amp; CAD</text>
+    <text x="16" y="76" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">TIA Portal · LabVIEW</text>
+    <text x="16" y="96" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">SolidWorks CSWA · Proteus</text>
+    <circle cx="226" cy="22" r="4" fill="#ea580c">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 4: Backend & 3D Web -->
+  <g transform="translate(832, 22)">
+    <rect width="246" height="126" rx="12" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">BUS_04 // DATA_WEB3D</text>
+    <text x="16" y="52" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">SCADA &amp; Digital Twin</text>
+    <text x="16" y="76" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">Flask · Node-RED · MySQL</text>
+    <text x="16" y="96" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">Three.js · React · TypeScript</text>
+    <circle cx="226" cy="22" r="4" fill="#818cf8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
