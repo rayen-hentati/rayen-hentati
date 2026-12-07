@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏭 TexTrack — Smart Textile Supervision (Capstone PFE)</h4>
+      <h4>🏭 <a href="https://github.com/rayen-hentati/tex-track">TexTrack — Smart Textile Supervision (Capstone PFE)</a></h4>
       <p><strong>FRACAMA SARL · ISET Radès</strong> — End-to-end Industry 4.0 traceability &amp; real-time energy monitoring for automotive textile lines.</p>
       <ul>
         <li><strong>Edge Hardware:</strong> ESP32 nodes reading RFID (MFRC522), energy (PZEM-004T), PIR, DHT22 &amp; LDR over MQTT</li>
@@ -36,30 +36,29 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🏥 SignCare — Sign Language AI &amp; IoT Vitals</h4>
-      <p><strong>Health Hackathon Team Project</strong> — Connected hospital room assistant empowering deaf &amp; mute patients to communicate with medical staff.</p>
+      <h4>🎯 <a href="https://github.com/rayen-hentati/vision-quality-inspection">Vision Quality Inspection — Real-Time Defect &amp; PLC Reject (PFA)</a></h4>
+      <p><strong>ENET&apos;Com Sfax · ING GII</strong> — Fail-safe computer vision bottle inspection &amp; automated ejector scheduling.</p>
       <ul>
-        <li><strong>My Role — AI Vision Model:</strong> Real-time Tunisian Sign Language recognition (static &amp; dynamic gestures)</li>
-        <li><strong>Medical Telemetry:</strong> ESP32 (MAX30102 SpO₂, AD8232 ECG, MPU6050, FSR402 IV sensor) → Flask + MySQL + Three.js 3D room</li>
+        <li><strong>Vision &amp; Actuation:</strong> OpenCV / YOLO per-part trigger zone, fail-safe NOC/NOK rules, Modbus TCP (OpenPLC) &amp; ESP32 servo drivers</li>
+        <li><strong>Supervision Stack:</strong> FastAPI REST + MJPEG stream, SQLite audit/CSV export &amp; React + TypeScript HMI dashboard</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 Robotics, CAD &amp; Hackathons</h4>
-      <p>Autonomous competition builds &amp; rapid mechatronic prototyping (2023–2026).</p>
+      <h4>🏥 SignCare &amp; <a href="https://github.com/rayen-hentati/Secure-Locker-AI">Secure Locker AI</a> — Applied Vision Systems</h4>
+      <p>Real-time human-centered vision &amp; connected IoT supervision builds.</p>
       <ul>
-        <li>Certified <strong>SOLIDWORKS CSWA</strong> &amp; <strong>3DSwymer Associate</strong></li>
-        <li><strong>Organizer:</strong> IR 2.0/3.0/4.0 (Robotek) &amp; FTR RobotBattle</li>
-        <li>Certified Robotics Trainer @ TryAngle Academy (2023)</li>
+        <li><strong>SignCare (Health Hackathon):</strong> Tunisian Sign Language AI + ESP32 vitals telemetry (MAX30102, AD8232, MPU6050, FSR402)</li>
+        <li><strong><a href="https://github.com/rayen-hentati/Secure-Locker-AI">Secure Locker AI</a>:</strong> Face verification, liveness detection &amp; MediaPipe touchless gesture locker control (TypeScript, React, Express, PostgreSQL)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🧭 Industry Track &amp; Credentials</h4>
+      <h4>🧭 Industry Track, Robotics &amp; Credentials</h4>
       <ul>
         <li><strong>ENET&apos;Com Sfax:</strong> Engineering Cycle — Industrial Computer Engineering (GII), 2nd Year</li>
         <li><strong>Internships:</strong> Airbus Aerospace Manufacturing (Mghira), FRACAMA SARL, La Poste Tunis</li>
-        <li><strong>NVIDIA Certified:</strong> Fundamentals of Deep Learning (2026)</li>
+        <li><strong>Certifications:</strong> <strong>SOLIDWORKS CSWA</strong> · <strong>3DSwymer</strong> · <strong>NVIDIA Deep Learning (2026)</strong> · Robotics Trainer (TryAngle)</li>
       </ul>
     </td>
   </tr>
